@@ -1,0 +1,18 @@
+variable "workload" { type = string }
+variable "environment" { type = string }
+variable "location" {
+  type    = string
+  default = "eastus2"
+}
+variable "vnet_cidr" {
+  type    = string
+  default = "10.10.0.0/16"
+}
+variable "subnet_cidr" {
+  type    = string
+  default = "10.10.1.0/24"
+}
+variable "tags" {
+  type    = map(string)
+  default = { ManagedBy = "Terraform" }
+}
